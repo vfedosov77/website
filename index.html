@@ -1,106 +1,195 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Robotics Vision Solutions</title>
-  <meta name="description" content="We tested autonomous driving in seven AlpaSim scenarios and demonstrated robotic pick and place in MuJoCo.">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #000; color: #fff; font: 400 17px/1.7 Montserrat, "Century Gothic", Arial, sans-serif; }
-    nav, section, header, footer { padding: 48px max(24px, calc(50% - 480px)); }
-    nav, address { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 30px; }
-    nav { padding-block: 24px; border-bottom: 1px solid #333; font-size: 13px; }
-    a { color: inherit; text-underline-offset: 5px; }
-    nav a { text-decoration: none; }
-    nav a:last-child { margin-left: auto; }
-    a[aria-current], a:hover { text-decoration: underline; }
-    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-    header { padding-block: clamp(56px, 8vw, 96px); text-align: center; }
-    h1, h2, .label { text-transform: uppercase; font-weight: 300; line-height: 1.3; letter-spacing: .09em; }
-    h1 { font-size: clamp(24px, 5vw, 52px); margin: 20px auto; }
-    h2 { font-size: clamp(20px, 3vw, 29px); margin: 0 0 20px; }
-    p { max-width: 72ch; margin: 0; }
-    header p { margin: auto; max-width: 60ch; color: #ddd; text-wrap: balance; }
-    .label { font-size: 12px; letter-spacing: .15em; color: #bbb; font-weight: 400; }
-    section, footer { border-top: 1px solid #333; }
-    .light { background: white; color: #111; }
-    .results { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; }
-    .results article + article { border-left: 1px solid #ccc; padding-left: 40px; }
-    .results p { margin-bottom: 22px; }
-    .results a { font-size: 15px; font-weight: 600; }
-    table { border-collapse: collapse; width: 100%; margin: 25px 0 18px; font-size: 16px; font-variant-numeric: tabular-nums; }
-    th, td { padding: 12px 0 12px 12px; text-align: right; border-bottom: 1px solid #444; }
-    th:first-child { text-align: left; padding-left: 0; }
-    tbody th { font-weight: 400; }
-    .note, figcaption { color: #ccc; font-size: 15px; }
-    dl { display: grid; grid-template-columns: auto 1fr; gap: 14px 36px; margin: 0; }
-    dt { font-weight: 600; }
-    dd { margin: 0; }
-    figure { margin: 0; }
-    video { display: block; width: 100%; max-height: 75vh; background: #111; margin-bottom: 15px; }
-    address { font-style: normal; justify-content: space-between; }
-    address + address { margin-top: 24px; }
-    address span { display: block; font-size: 14px; color: #bbb; }
-    @media (max-width: 740px) {
-      body { font-size: 16px; }
-      nav { display: grid; grid-template-columns: 1fr auto; gap: 10px 16px; }
-      nav a:nth-child(3) { grid-column: 1 / -1; }
-      nav a:last-child { grid-column: 2; grid-row: 1; }
-      .results, dl { grid-template-columns: 1fr; }
-      .results article + article { padding: 32px 0 0; border-left: 0; border-top: 1px solid #ccc; }
-      address { flex-direction: column; align-items: start; }
-      dl { gap: 4px; }
-      dd + dt { margin-top: 14px; }
-      table { font-size: 13px; line-height: 1.45; }
-      th, td { padding: 12px 0 12px 6px; }
-      section, footer { padding-block: 36px; }
-    }
-    @media (max-width: 370px) {
-      nav, section, header, footer { padding-inline: 16px; }
-      h1 { font-size: 21px; }
-    }
-  </style>
-</head>
-<body>
-  <nav aria-label="Main">
-    <a href="index.html" aria-current="page">Overview</a>
-    <a href="driving.html">Autonomous Driving</a>
-    <a href="robotics.html">Dexterous Robotics &amp; Manipulation</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <main>
-    <header>
-      <div class="label">Simulation results</div>
-      <h1>Robotics Vision Solutions</h1>
-      <p>We tested autonomous driving in seven AlpaSim scenarios and demonstrated robotic pick and place in MuJoCo.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Robotics Vision Solutions | Physical AI research</title>
+    <meta
+      name="description"
+      content="Research in imitation learning, dexterous manipulation and end-to-end autonomous driving."
+    />
+    <meta name="theme-color" content="#111414" />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body id="top">
+    <header class="mast">
+      <nav class="wrap">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Robotics Vision Solutions home"
+          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span
+          ><b>RVS</b
+          ><span class="brand-name">Robotics Vision<br />Solutions</span></a
+        >
+        <div class="links">
+          <a href="index.html" aria-current="page">Overview</a
+          ><a href="robotics.html">Robotics</a
+          ><a href="driving.html">Driving</a><a href="vla.html">VLA</a>
+        </div>
+        <a class="contact-link" href="#contact"
+          >Contact <span aria-hidden="true">↗</span></a
+        >
+      </nav>
     </header>
-    <section class="light results" aria-label="Results by application">
-      <article>
-        <h2>Autonomous driving</h2>
-        <p>Our vehicle recorded no collisions or off-road incidents in seven AlpaSim scenarios. In CARLA, it recorded 0.39 collisions per kilometer, compared with 1.92 for the baseline.</p>
-        <a href="driving.html">View driving results <span aria-hidden="true">→</span></a>
-      </article>
-      <article>
-        <h2>Dexterous robotics</h2>
-        <p>In MuJoCo, a robotic hand lifted an object 10.8 cm above the table, carried it to the designated area and released it there.</p>
-        <a href="robotics.html">View robotics results <span aria-hidden="true">→</span></a>
-      </article>
-    </section>
-  </main>
-  <footer id="contact">
-    <h2>Contact</h2>
-    <address>
-      <div><strong>Vladimir Fedosov</strong><span>Founder, Robotics Vision Solutions</span></div>
-      <a href="tel:+491757327157">+49 175 7327157</a>
-      <a href="mailto:vfedosov77@gmail.com">vfedosov77@gmail.com</a>
-    </address>
-    <address>
-      <div><strong>Artemiy Grinenko</strong></div>
-      <a href="tel:+4915259055646">+49 152 59055646</a>
-      <a href="mailto:grinenko.artemiy@gmail.com">grinenko.artemiy@gmail.com</a>
-    </address>
-  </footer>
-</body>
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="wrap hero-layout">
+          <div class="intro">
+            <p class="eyebrow"><i></i> Physical AI research</p>
+            <h1 id="headline">
+              Vision into<br /><em>action</em><span>.</span>
+            </h1>
+            <p class="lede">
+              We build vision-based systems for dexterous robotics and
+              end-to-end autonomous driving.
+            </p>
+            <a class="primary" href="#research"
+              >Explore our research <span aria-hidden="true">↘</span></a
+            >
+          </div>
+          <div class="viewer" aria-label="3D research scenes">
+            <div class="viewer-head">
+              <span class="cross" aria-hidden="true"></span
+              ><span id="figure">FIG. 01</span><i></i
+              ><span id="scene-title">Imitation learning</span>
+            </div>
+            <div
+              class="stage"
+              id="stage"
+              role="img"
+              aria-label="Two robots watch people assemble parts on a TV and copy their movements."
+            >
+              <img
+                class="poster"
+                id="poster"
+                src="assets/lab-poster.webp"
+                alt=""
+              />
+            </div>
+            <div class="viewer-foot">
+              <span class="scene-status"
+                ><i></i><span id="status">Scene study</span></span
+              ><span class="player"
+                ><span id="time">00:00</span
+                ><button
+                  id="pause"
+                  aria-label="Pause animation"
+                  title="Pause animation"
+                  hidden
+                >
+                  <span class="pause-icon"></span></button
+              ></span>
+            </div>
+          </div>
+        </div>
+        <div class="wrap scene-bar">
+          <span class="scene-label">Scene select <i></i></span>
+          <div class="switches" role="group" aria-label="Select scene">
+            <button data-scene="robotics" aria-pressed="true">
+              <small>01</small> Robotic imitation
+            </button>
+            <button data-scene="driving" aria-pressed="false">
+              <small>02</small> E2E driving
+            </button>
+          </div>
+          <button id="view" hidden>City view ↗</button>
+        </div>
+      </section>
+      <section class="research wrap" id="research">
+        <p class="eyebrow"><i></i> Research programs</p>
+        <h2>Results<span>.</span></h2>
+        <div class="programs">
+          <a class="program" href="robotics.html"
+            ><div class="cover robotics">
+              <img
+                src="assets/robotics-study.webp"
+                alt=""
+                loading="lazy"
+              /><span class="fig">FIG. 01</span>
+            </div>
+            <div class="program-body">
+              <h3>Dexterous robotics</h3>
+              <p>
+                In MuJoCo, a robotic hand lifted an object 10.8 cm, carried it
+                across a table and released it in the target area.
+              </p>
+              <span class="more"
+                >View robotics results<b aria-hidden="true">↗</b></span
+              >
+            </div></a
+          ><a class="program" href="driving.html"
+            ><div class="cover driving">
+              <img src="assets/driving-study.webp" alt="" loading="lazy" /><span
+                class="fig"
+                >FIG. 02</span
+              >
+            </div>
+            <div class="program-body">
+              <h3>Autonomous driving</h3>
+              <p>
+                Our vehicle recorded zero collisions in seven AlpaSim scenarios
+                and reduced collisions per kilometer in CARLA.
+              </p>
+              <span class="more"
+                >View driving results<b aria-hidden="true">↗</b></span
+              >
+            </div></a
+          >
+          <a class="program program-wide" href="vla.html">
+            <div class="cover">
+              <img src="assets/vla/cones.webp" alt="" loading="lazy" />
+              <span class="fig">FIG. 03 / NEW</span>
+            </div>
+            <div class="program-body">
+              <h3>Fast-learning VLA</h3>
+              <p>
+                It explains its plan, then drives it. 7.62 on the Waymo driving
+                validation set after just 40,000 fine-tuning scenes.
+              </p>
+              <span class="more">Meet the model<b aria-hidden="true">↗</b></span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="footer-head">
+          <p class="eyebrow"><i></i> Contact</p>
+          <h2>Get in touch<span>.</span></h2>
+        </div>
+        <div class="contacts">
+          <address>
+            <strong>Vladimir Fedosov</strong
+            ><small>Founder, Robotics Vision Solutions</small
+            ><a href="mailto:vfedosov77@gmail.com">vfedosov77@gmail.com</a
+            ><a href="tel:+491757327157">+49 175 7327157</a>
+          </address>
+          <address>
+            <strong>Artemiy Grinenko</strong
+            ><a href="mailto:grinenko.artemiy@gmail.com"
+              >grinenko.artemiy@gmail.com</a
+            ><a href="tel:+4915259055646">+49 152 59055646</a>
+          </address>
+        </div>
+        <div class="footline">
+          <a
+            class="brand"
+            href="index.html"
+            aria-label="Robotics Vision Solutions home"
+            ><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span
+            ><b>RVS</b
+            ><span class="brand-name">Robotics Vision<br />Solutions</span></a
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <script defer src="assets/vendor/three.min.js"></script>
+    <script defer src="assets/scenes/geometry.js"></script>
+    <script defer src="assets/scenes/demonstration.js"></script>
+    <script defer src="assets/scenes/robotics.js"></script>
+    <script defer src="assets/scenes/driving.js"></script>
+    <script defer src="assets/viewer.js"></script>
+  </body>
 </html>
